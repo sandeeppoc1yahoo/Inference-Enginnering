@@ -4,3 +4,6 @@ dist
 .freebuff
 .DS_Store
 *.local
+
+# Local Netlify folder
+.netlify
